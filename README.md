@@ -2,7 +2,7 @@
 
 An Airbnb-style web app for listing places to stay. Anyone can browse the listings. Once you sign up, you can add your own place with a photo, edit or delete it, and leave star ratings and reviews.
 
-I built this while following a full-stack web development course, writing the code by hand to learn how the pieces fit together.
+**Coded entirely by hand.** I wrote every line of this app myself, without AI-generated code, while following a full-stack web development course. The goal was to really understand how routing, authentication, databases and image uploads work together.
 
 **Live site:** https://major-project-ih9d.onrender.com/listings
 
